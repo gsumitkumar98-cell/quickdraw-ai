@@ -1,0 +1,15 @@
+.draw-page {
+  height: 100vh;
+  background: #facc15;
+  text-align: center;
+  padding-top: 30px;
+}
+canvas {
+  background: white;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.timer {
+  font-size: 22px;
+  margin: 10px;
+}

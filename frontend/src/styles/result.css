@@ -1,0 +1,33 @@
+.results-page {
+  background: #facc15;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 140px);
+  gap: 20px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.icon.ok { color: #22c55e; }
+.icon.bad { color: #ef4444; }
+
+.label {
+  margin-top: 10px;
+  font-weight: 600;
+}

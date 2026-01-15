@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #ffffff;
+}
+
+
+.landing {
+  height: 100vh;
+  background: white;
+  text-align: center;
+  padding-top: 120px;
+}
+button {
+  padding: 16px 40px;
+  font-size: 20px;
+  background: #facc15;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
